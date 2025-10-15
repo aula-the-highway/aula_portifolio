@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifolio — Flávio Rezende Luna</title>
+    <style>
+        :root{
+            --bg:#f5f7fb;
+            --card:#ffffff;
+            --accent:#0b66c3;
+            --muted:#6b7280;
+            --maxw:980px;
+            --radius:12px;
+            --glass: rgba(255,255,255,0.6);
+        }
+        *{box-sizing:border-box}
+        body{
+            margin:0;
+            font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+            background: linear-gradient(180deg,var(--bg),#eef3fb 60%);
+            color:#111827;
+            -webkit-font-smoothing:antialiased;
+            -moz-osx-font-smoothing:grayscale;
+            padding:2rem;
+            display:flex;
+            justify-content:center;
+        }
+        .wrap{
+            width:100%;
+            max-width:var(--maxw);
+            background:linear-gradient(180deg,var(--card),#fbfdff);
+            border-radius:var(--radius);
+            box-shadow:0 10px 30px rgba(15,23,42,0.08);
+            overflow:hidden;
+        }
+        header.hero{
+            display:flex;
+            gap:1.25rem;
+            align-items:center;
+            padding:2rem;
+            background:linear-gradient(90deg,rgba(11,102,195,0.08), rgba(11,102,195,0.02));
+        }
+        .avatar{
+            flex:0 0 110px;
+            height:110px;
+            border-radius:18px;
+            background: linear-gradient(135deg,var(--accent),#2aa4ff);
+            color:white;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-weight:700;
+            font-size:1.75rem;
+            box-shadow:0 6px 18px rgba(11,102,195,0.12);
+        }
+        .hero-body{
+            flex:1;
+        }
+        .hero-body h1{
+            margin:0 0 .25rem 0;
+            font-size:1.6rem;
+            letter-spacing:-0.01em;
+        }
+        .role{
+            margin:0;
+            color:var(--muted);
+            font-size:0.95rem;
+        }
+        .contact-inline{
+            margin-top:.6rem;
+            display:flex;
+            gap:1rem;
+            flex-wrap:wrap;
+            color:var(--muted);
+            font-size:0.9rem;
+        }
+        main{
+            padding:2rem;
+            display:grid;
+            grid-template-columns: 1fr 320px;
+            gap:1.25rem;
+        }
+        .card{
+            background:var(--card);
+            border-radius:10px;
+            padding:1rem 1.1rem;
+            box-shadow:0 6px 18px rgba(15,23,42,0.04);
+        }
+        .summary p{
+            margin:0 0 .75rem 0;
+            line-height:1.5;
+            color:#374151;
+            font-size:0.98rem;
+        }
+        h2{
+            margin:0 0 .6rem 0;
+            font-size:1.05rem;
+            color:#0f172a;
+        }
+        ul{padding-left:1.1rem;margin:0 0 0.6rem 0}
+        li{margin:0.35rem 0;color:#374151}
+        .skills{
+            display:flex;
+            gap:.5rem;
+            flex-wrap:wrap;
+            margin-top:.4rem;
+        }
+        .skill{
+            background:rgba(11,102,195,0.08);
+            color:var(--accent);
+            padding:.35rem .6rem;
+            border-radius:999px;
+            font-size:0.85rem;
+            font-weight:600;
+        }
+        aside .card + .card{margin-top:1rem}
+        .contact a{
+            color:var(--accent);
+            text-decoration:none;
+            font-weight:600;
+        }
+        footer{
+            padding:1rem 2rem;
+            text-align:center;
+            font-size:0.9rem;
+            color:var(--muted);
+            background:linear-gradient(180deg,rgba(0,0,0,0.02),transparent);
+        }
+
+        /* responsive */
+        @media (max-width:880px){
+            main{grid-template-columns:1fr; padding:1rem}
+            .avatar{flex:0 0 88px;height:88px}
+            .wrap{margin:0 0 2rem 0}
+        }
+    </style>
+</head>
+<body>
+   <div class="wrap" role="main">
+       <header class="hero">
+           <div class="avatar" aria-hidden="true"><img src="teacher.webp" alt=""></div>
+           <div class="hero-body">
+               <h1>Flávio Rezende Luna</h1>
+               <p class="role">Professor de Informática • Desenvolvedor Web • Tecnólogo em Redes</p>
+               <div class="contact-inline">
+                   <div>Email: <strong style="color:var(--accent);margin-left:.35rem">flavio.sq1@outlook.com</strong></div>
+                   <div>Telefone: <strong style="color:var(--accent);margin-left:.35rem">(11) 9xxxx-xxxx</strong></div>
+                   <div><a href="https://www.linkedin.com/in/flaviorezendeluna" target="_blank" rel="noopener noreferrer">linkedin.com/in/flaviorezendeluna</a></div>
+               </div>
+           </div>
+       </header>
+
+       <main>
+           <section aria-labelledby="sobre" class="card summary">
+               <h2 id="sobre">Sobre</h2>
+               <p>Tenho 39 anos e atualmente ministro aulas de informática para turmas dos cursos de tecnologia, administração, games, robótica e programação. Um dos grandes desafios que enfrento no momento é ministrar aulas para o curso Técnico em TI, onde consigo ensinar e, ao mesmo tempo, aprender sobre esse incrível mundo de possibilidades que a Tecnologia da Informação nos proporciona.</p>
+               <p>Estou me formando em Redes, com especialização em implantação, administração e segurança de redes de computadores. Tenho experiência em desenvolvimento web, utilizando tecnologias como HTML, CSS, JavaScript, PHP e MySQL. Além disso, possuo conhecimentos em frameworks como Bootstrap e jQuery.</p>
+               <p>Tenho habilidades em design responsivo, otimização de desempenho e boas práticas de desenvolvimento. Estou sempre em busca de novos desafios e oportunidades para aprimorar minhas habilidades e contribuir para projetos inovadores.</p>
+
+               <hr style="border:0;height:1px;background:#eef2ff;margin:1rem 0;">
+
+               <h2>Experiência</h2>
+               <ul>
+                   <li><strong>Professor de Informática</strong> — ETEC (2022 - Presente)</li>
+                   <li><strong>Desenvolvedor Web Freelancer</strong> — (2020 - Presente)</li>
+                   <li><strong>Estagiário em Desenvolvimento Web</strong> — Empresa XYZ (2019 - 2020)</li>
+               </ul>
+
+               <h2>Formação Acadêmica</h2>
+               <ul>
+                   <li>Técnico em Informática - ETEC (2022 - 2024)</li>
+                   <li>Tecnólogo em Redes de Computadores - FATEC (2021 - 2024)</li>
+                   <li>Especialização em Implantação, Administração e Segurança de Redes - FATEC (2023 - 2024)</li>
+               </ul>
+           </section>
+
+           <aside>
+               <div class="card">
+                   <h2>Habilidades</h2>
+                   <div class="skills">
+                       <span class="skill">HTML</span>
+                       <span class="skill">CSS</span>
+                       <span class="skill">JavaScript</span>
+                       <span class="skill">PHP</span>
+                       <span class="skill">MySQL</span>
+                       <span class="skill">Bootstrap</span>
+                       <span class="skill">jQuery</span>
+                       <span class="skill">Redes</span>
+                       <span class="skill">Segurança</span>
+                   </div>
+               </div>
+
+               <div class="card contact" aria-labelledby="contato">
+                   <h2 id="contato">Contato</h2>
+                   <p>Email: <a href="mailto:flavio.sq1@outlook.com">flavio.sq1@outlook.com</a></p>
+                   <p>Telefone: (11) 9xxxx-xxxx</p>
+                   <p>LinkedIn: <a href="https://www.linkedin.com/in/flaviorezendeluna" target="_blank" rel="noopener noreferrer">linkedin.com/in/flaviorezendeluna</a></p>
+               </div>
+           </aside>
+       </main>
+
+       <footer>
+           © <span id="year">2025</span> Flávio Rezende Luna
+       </footer>
+   </div>
+
+   <script>
+       // atualiza o ano no rodapé
+       document.getElementById('year').textContent = new Date().getFullYear();
+   </script>
+</body>
+</html>
